@@ -1,0 +1,13 @@
+- sum : is the sum of all payments
+- min : is the smallest paid amount
+- max : is the largest paid amount
+- avg : is the average paid amount and time spent
+- data :
+    - number : the carImpl number (id)
+    - from : the entry time
+    - to : the leave time
+    - duration : parking duration
+    - client type : the type of all possible clients
+    - carImpl type : the type of all cars
+    - licence : the licence of cars
+    - price : the mount to be paid
